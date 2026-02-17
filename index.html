@@ -1,0 +1,50 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <title>OpenClaw – Your Personal AI Assistant</title>
+    <meta name="description" content="OpenClaw is a self‑hosted AI assistant that lives in your favorite chat apps.">
+    <meta name="viewport" content="width=device-width, initial-scale=1">
+    <link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;600&display=swap" rel="stylesheet">
+    <style>
+        body {margin:0;font-family:'Inter',sans-serif;line-height:1.6;color:#333;background:#f9fafb;}
+        header{background:#0d6efd;color:#fff;padding:4rem 2rem;text-align:center;}
+        header h1{margin:0 0 .5rem;font-size:2.5rem;}
+        header p{margin:.5rem 0 1.5rem;font-size:1.2rem;}
+        .btn-primary{background:#fff;color:#0d6efd;border:none;padding:.75rem 1.5rem;font-size:1rem;border-radius:.4rem;cursor:pointer;}
+        .section{padding:3rem 2rem;max-width:900px;margin:0 auto;}
+        .features{display:flex;flex-wrap:wrap;gap:2rem;}
+        .feature{flex:1 1 260px;background:#fff;border-radius:.5rem;padding:1.5rem;box-shadow:0 2px 6px rgba(0,0,0,.05);}
+        footer{background:#222;color:#ccc;text-align:center;padding:1.5rem;font-size:.9rem;}
+        a{color:#0d6efd;}
+    </style>
+</head>
+<body>
+<header>
+    <h1>OpenClaw</h1>
+    <p>Personal AI assistant that lives in the chat apps you already use.</p>
+    <a href="#get-started" class="btn-primary">Get Started</a>
+</header>
+<section class="section" id="features">
+    <h2>Why OpenClaw?</h2>
+    <div class="features">
+        <div class="feature"><h3>🛠️ Self‑hosted</h3><p>Run it on your laptop, Raspberry Pi, VPS or any machine you control.</p></div>
+        <div class="feature"><h3>🔐 Privacy‑first</h3><p>Your data never leaves your server. No third‑party clouds.</p></div>
+        <div class="feature"><h3>💬 Multi‑channel</h3><p>Works in Telegram, WhatsApp, Discord, Signal… and more.</p></div>
+        <div class="feature"><h3>🧠 Persistent memory</h3><p>Remember facts, preferences, and long‑term goals across sessions.</p></div>
+    </div>
+</section>
+<section class="section" id="get-started">
+    <h2>Get Started in 3 Steps</h2>
+    <ol>
+        <li>Clone the repo: <code>git clone https://github.com/openclaw/openclaw.git</code></li>
+        <li>Configure your bot token (Telegram example):<pre>openclaw configure --section telegram</pre></li>
+        <li>Run the gateway: <code>openclaw gateway start</code></li>
+    </ol>
+    <p>See the <a href="https://docs.openclaw.ai">official docs</a> for detailed tutorials.</p>
+</section>
+<footer>
+    © 2026 OpenClaw • <a href="https://github.com/openclaw/openclaw">GitHub</a> • <a href="https://discord.com/invite/clawd">Discord Community</a>
+</footer>
+</body>
+</html>
